@@ -1,0 +1,1258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bank of Madras – BOM | Your Trusted Banking Partner</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400&family=Mulish:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+
+:root {
+  --red: #c0282d;
+  --red-dark: #a01e23;
+  --red-light: #e8353b;
+  --orange: #e8791e;
+  --gold: #d4a017;
+  --navy: #1a2a4a;
+  --navy-light: #223360;
+  --white: #ffffff;
+  --off-white: #f5f5f5;
+  --light-gray: #f0f0f0;
+  --mid-gray: #e0e0e0;
+  --text: #222222;
+  --text-muted: #666666;
+  --text-light: #999999;
+  --border: #dddddd;
+  --shadow: 0 2px 12px rgba(0,0,0,0.1);
+  --shadow-md: 0 4px 24px rgba(0,0,0,0.12);
+}
+
+body { font-family: 'Mulish', sans-serif; color: var(--text); background: var(--white); font-size: 14px; }
+
+a { text-decoration: none; color: inherit; }
+ul { list-style: none; }
+
+/* ========== TOP BAR ========== */
+.top-bar {
+  background: var(--navy);
+  color: #ccd6f0;
+  font-size: 12px;
+  padding: 6px 0;
+}
+.top-bar-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.top-bar a { color: #ccd6f0; transition: color 0.2s; }
+.top-bar a:hover { color: var(--white); }
+.top-bar-left, .top-bar-right { display: flex; gap: 20px; align-items: center; }
+.top-bar-divider { width: 1px; height: 14px; background: rgba(255,255,255,0.2); }
+.top-bar .btn-login {
+  background: var(--red);
+  color: white;
+  padding: 4px 14px;
+  border-radius: 3px;
+  font-weight: 700;
+  font-size: 12px;
+  transition: background 0.2s;
+}
+.top-bar .btn-login:hover { background: var(--red-light); }
+
+/* ========== HEADER ========== */
+header {
+  background: var(--white);
+  border-bottom: 3px solid var(--red);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  position: sticky;
+  top: 0;
+  z-index: 200;
+}
+.header-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 72px;
+}
+
+/* LOGO */
+.logo-wrap { display: flex; align-items: center; gap: 14px; }
+.logo-emblem {
+  width: 56px; height: 56px;
+  background: linear-gradient(145deg, var(--red) 0%, var(--red-dark) 100%);
+  border-radius: 50%;
+  display: flex; flex-direction: column;
+  align-items: center; justify-content: center;
+  border: 3px solid var(--gold);
+  box-shadow: 0 2px 8px rgba(192,40,45,0.3);
+}
+.logo-emblem-inner {
+  font-family: 'Noto Serif', serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: white;
+  letter-spacing: -1px;
+  line-height: 1;
+}
+.logo-emblem-sub {
+  font-size: 8px;
+  color: var(--gold);
+  letter-spacing: 2px;
+  font-weight: 700;
+  margin-top: 1px;
+}
+.logo-text-wrap { display: flex; flex-direction: column; }
+.logo-name {
+  font-family: 'Noto Serif', serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--red);
+  letter-spacing: 0.5px;
+  line-height: 1.1;
+}
+.logo-tagline {
+  font-size: 11px;
+  color: var(--navy);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-weight: 600;
+  margin-top: 2px;
+}
+.logo-est {
+  font-size: 10px;
+  color: var(--text-muted);
+  letter-spacing: 1px;
+}
+
+/* HEADER RIGHT */
+.header-right { display: flex; align-items: center; gap: 8px; }
+.hdr-btn {
+  padding: 8px 18px;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  border: none;
+  transition: all 0.2s;
+  letter-spacing: 0.3px;
+}
+.hdr-btn-outline {
+  background: transparent;
+  border: 2px solid var(--red);
+  color: var(--red);
+}
+.hdr-btn-outline:hover { background: var(--red); color: white; }
+.hdr-btn-solid { background: var(--red); color: white; }
+.hdr-btn-solid:hover { background: var(--red-dark); }
+.hdr-search {
+  width: 36px; height: 36px;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  background: var(--off-white);
+  display: flex; align-items: center; justify-content: center;
+  cursor: pointer;
+  color: var(--text-muted);
+  font-size: 15px;
+  transition: all 0.2s;
+}
+.hdr-search:hover { background: var(--red); color: white; border-color: var(--red); }
+
+/* ========== NAV ========== */
+nav {
+  background: var(--navy);
+}
+.nav-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  align-items: stretch;
+}
+.nav-item {
+  position: relative;
+}
+.nav-link {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 13px 18px;
+  color: rgba(255,255,255,0.88);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  transition: all 0.2s;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.nav-link:hover, .nav-link.active { background: var(--red); color: white; }
+.nav-link .arrow { font-size: 9px; opacity: 0.7; margin-top: 1px; }
+
+/* Dropdown */
+.dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: white;
+  border-top: 3px solid var(--red);
+  box-shadow: 0 8px 32px rgba(0,0,0,0.15);
+  min-width: 220px;
+  z-index: 300;
+  display: none;
+  border-radius: 0 0 6px 6px;
+  overflow: hidden;
+}
+.nav-item:hover .dropdown { display: block; }
+.dropdown a {
+  display: block;
+  padding: 10px 20px;
+  color: var(--text);
+  font-size: 13px;
+  border-bottom: 1px solid var(--light-gray);
+  transition: all 0.15s;
+  font-weight: 500;
+}
+.dropdown a:hover { background: var(--off-white); color: var(--red); padding-left: 26px; }
+.dropdown a:last-child { border-bottom: none; }
+
+/* ========== HERO BANNER ========== */
+.hero {
+  background: linear-gradient(110deg, var(--navy) 0%, var(--navy-light) 50%, #2d4070 100%);
+  position: relative;
+  overflow: hidden;
+}
+.hero::before {
+  content: '';
+  position: absolute;
+  right: -60px; top: -60px;
+  width: 500px; height: 500px;
+  background: radial-gradient(circle, rgba(192,40,45,0.15) 0%, transparent 70%);
+  pointer-events: none;
+}
+.hero::after {
+  content: '';
+  position: absolute;
+  left: 30%;
+  bottom: -80px;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.03);
+  pointer-events: none;
+}
+.hero-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 60px 24px;
+  display: grid;
+  grid-template-columns: 1fr 420px;
+  gap: 60px;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+}
+
+/* Hero Left */
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(212,160,23,0.15);
+  border: 1px solid rgba(212,160,23,0.4);
+  border-radius: 100px;
+  padding: 5px 14px;
+  font-size: 11px;
+  color: var(--gold);
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+.hero-badge::before {
+  content: '★';
+  font-size: 10px;
+}
+.hero h1 {
+  font-family: 'Noto Serif', serif;
+  font-size: clamp(28px, 3.5vw, 46px);
+  font-weight: 700;
+  color: white;
+  line-height: 1.2;
+  margin-bottom: 16px;
+}
+.hero h1 span { color: var(--gold); }
+.hero-desc {
+  font-size: 15px;
+  color: rgba(255,255,255,0.72);
+  line-height: 1.8;
+  margin-bottom: 32px;
+  max-width: 520px;
+  font-weight: 300;
+}
+.hero-btns { display: flex; gap: 14px; flex-wrap: wrap; }
+.btn-hero-primary {
+  background: var(--red);
+  color: white;
+  padding: 12px 28px;
+  border-radius: 4px;
+  font-weight: 700;
+  font-size: 14px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s;
+  box-shadow: 0 4px 16px rgba(192,40,45,0.35);
+}
+.btn-hero-primary:hover { background: var(--red-light); transform: translateY(-1px); }
+.btn-hero-outline {
+  background: transparent;
+  color: white;
+  padding: 12px 28px;
+  border-radius: 4px;
+  font-weight: 700;
+  font-size: 14px;
+  border: 1.5px solid rgba(255,255,255,0.4);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.btn-hero-outline:hover { border-color: white; background: rgba(255,255,255,0.08); }
+.hero-stats {
+  display: flex;
+  gap: 32px;
+  margin-top: 40px;
+  padding-top: 32px;
+  border-top: 1px solid rgba(255,255,255,0.12);
+}
+.h-stat-val {
+  font-family: 'Noto Serif', serif;
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--gold);
+}
+.h-stat-label { font-size: 12px; color: rgba(255,255,255,0.55); margin-top: 3px; font-weight: 500; }
+
+/* ========== LOAN FORM CARD ========== */
+.loan-card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.35);
+  overflow: hidden;
+}
+.loan-card-header {
+  background: var(--red);
+  padding: 18px 24px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.loan-card-header .icon {
+  width: 36px; height: 36px;
+  background: rgba(255,255,255,0.2);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 16px;
+}
+.loan-card-title {
+  font-family: 'Noto Serif', serif;
+  font-size: 16px;
+  font-weight: 700;
+  color: white;
+}
+.loan-card-subtitle { font-size: 11px; color: rgba(255,255,255,0.75); margin-top: 2px; font-weight: 500; }
+.loan-form { padding: 22px 24px; }
+.lf-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 12px; }
+.lf-row.single { grid-template-columns: 1fr; }
+.lf-group { display: flex; flex-direction: column; gap: 5px; }
+.lf-group label { font-size: 11px; font-weight: 700; color: var(--text-muted); letter-spacing: 0.5px; text-transform: uppercase; }
+.lf-group input, .lf-group select {
+  border: 1.5px solid var(--border);
+  border-radius: 5px;
+  padding: 9px 12px;
+  font-size: 13px;
+  font-family: 'Mulish', sans-serif;
+  color: var(--text);
+  background: var(--off-white);
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  width: 100%;
+  -webkit-appearance: none;
+}
+.lf-group input::placeholder { color: var(--text-light); }
+.lf-group input:focus, .lf-group select:focus {
+  border-color: var(--red);
+  box-shadow: 0 0 0 3px rgba(192,40,45,0.08);
+  background: white;
+}
+.lf-group select {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%23999'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  background-color: var(--off-white);
+  cursor: pointer;
+}
+.lf-group select option { background: white; }
+.btn-predict {
+  width: 100%;
+  background: var(--red);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 13px;
+  font-size: 14px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: all 0.2s;
+  letter-spacing: 0.5px;
+  margin-top: 6px;
+  font-family: 'Mulish', sans-serif;
+}
+.btn-predict:hover { background: var(--red-dark); box-shadow: 0 4px 16px rgba(192,40,45,0.3); }
+.lf-result {
+  display: none;
+  border-radius: 5px;
+  padding: 12px 16px;
+  font-size: 13px;
+  font-weight: 700;
+  text-align: center;
+  margin-top: 12px;
+  border-left: 4px solid;
+}
+.lf-result.approved { display: block; background: #f0fdf4; border-color: #16a34a; color: #15803d; }
+.lf-result.rejected { display: block; background: #fff1f2; border-color: var(--red); color: var(--red-dark); }
+
+/* ========== QUICK ACCESS ========== */
+.quick-access {
+  background: var(--off-white);
+  border-bottom: 1px solid var(--mid-gray);
+}
+.qa-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  overflow-x: auto;
+}
+.qa-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 20px 28px;
+  border-right: 1px solid var(--mid-gray);
+  cursor: pointer;
+  transition: all 0.2s;
+  min-width: 110px;
+  text-align: center;
+  flex-shrink: 0;
+}
+.qa-item:first-child { border-left: 1px solid var(--mid-gray); }
+.qa-item:hover { background: white; }
+.qa-item:hover .qa-icon { background: var(--red); color: white; }
+.qa-icon {
+  width: 44px; height: 44px;
+  border-radius: 50%;
+  background: white;
+  border: 1.5px solid var(--border);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 18px;
+  transition: all 0.2s;
+}
+.qa-label { font-size: 12px; color: var(--text-muted); font-weight: 600; }
+
+/* ========== SECTION COMMON ========== */
+.section { max-width: 1280px; margin: 0 auto; padding: 60px 24px; }
+.sec-tag {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--red);
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+.sec-title {
+  font-family: 'Noto Serif', serif;
+  font-size: clamp(22px, 2.5vw, 32px);
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 6px;
+}
+.sec-sub { font-size: 14px; color: var(--text-muted); line-height: 1.7; }
+.sec-header { margin-bottom: 40px; }
+.sec-header-flex { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 40px; }
+.link-all { font-size: 13px; color: var(--red); font-weight: 700; display: flex; align-items: center; gap: 4px; white-space: nowrap; }
+.link-all:hover { text-decoration: underline; }
+.divider-line { border: none; border-top: 1px solid var(--mid-gray); }
+
+/* ========== PRODUCTS GRID ========== */
+.products-bg { background: white; }
+.products-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.product-card {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow: hidden;
+  transition: all 0.25s;
+  cursor: pointer;
+}
+.product-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); border-color: var(--red); }
+.product-card:hover .product-icon { background: var(--red); color: white; }
+.product-card-top {
+  padding: 24px 20px 16px;
+  border-bottom: 1px solid var(--light-gray);
+}
+.product-icon {
+  width: 48px; height: 48px;
+  border-radius: 10px;
+  background: rgba(192,40,45,0.08);
+  color: var(--red);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 22px;
+  margin-bottom: 14px;
+  transition: all 0.25s;
+}
+.product-name { font-size: 15px; font-weight: 700; color: var(--navy); margin-bottom: 6px; }
+.product-desc { font-size: 12px; color: var(--text-muted); line-height: 1.6; }
+.product-card-bottom {
+  padding: 12px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--off-white);
+}
+.product-rate { font-size: 13px; }
+.product-rate-val { font-weight: 800; color: var(--red); font-size: 16px; }
+.product-rate-label { font-size: 11px; color: var(--text-muted); }
+.product-apply {
+  font-size: 12px;
+  color: var(--red);
+  font-weight: 700;
+  cursor: pointer;
+  display: flex; align-items: center; gap: 3px;
+}
+
+/* ========== NEWS / NOTICES ========== */
+.notices-bg { background: var(--off-white); border-top: 1px solid var(--mid-gray); border-bottom: 1px solid var(--mid-gray); }
+.notices-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+.notice-box { background: white; border-radius: 8px; border: 1px solid var(--border); overflow: hidden; }
+.notice-box-header {
+  background: var(--navy);
+  color: white;
+  padding: 14px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-weight: 700;
+  font-size: 14px;
+}
+.notice-box-header a { font-size: 12px; color: rgba(255,255,255,0.7); font-weight: 500; }
+.notice-box-header a:hover { color: white; }
+.notice-item {
+  padding: 13px 20px;
+  border-bottom: 1px solid var(--light-gray);
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  transition: background 0.2s;
+  cursor: pointer;
+}
+.notice-item:last-child { border-bottom: none; }
+.notice-item:hover { background: var(--off-white); }
+.notice-dot {
+  width: 8px; height: 8px;
+  background: var(--red);
+  border-radius: 50%;
+  flex-shrink: 0;
+  margin-top: 5px;
+}
+.notice-text { font-size: 13px; color: var(--text); line-height: 1.55; font-weight: 500; }
+.notice-date { font-size: 11px; color: var(--text-light); margin-top: 4px; }
+
+/* ========== WHY CHOOSE ========== */
+.why-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.why-card {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 28px 24px;
+  text-align: center;
+  transition: all 0.25s;
+}
+.why-card:hover { border-color: var(--red); box-shadow: var(--shadow); }
+.why-icon {
+  width: 60px; height: 60px;
+  border-radius: 50%;
+  background: rgba(192,40,45,0.08);
+  color: var(--red);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 26px;
+  margin: 0 auto 16px;
+}
+.why-title { font-size: 15px; font-weight: 700; color: var(--navy); margin-bottom: 8px; }
+.why-desc { font-size: 13px; color: var(--text-muted); line-height: 1.7; }
+
+/* ========== MARQUEE ========== */
+.marquee-bar { background: var(--red); padding: 10px 0; overflow: hidden; }
+.marquee-inner { display: flex; gap: 60px; animation: marquee 25s linear infinite; white-space: nowrap; }
+@keyframes marquee { from{transform:translateX(0)} to{transform:translateX(-50%)} }
+.marquee-item { display: flex; align-items: center; gap: 8px; font-size: 12px; color: rgba(255,255,255,0.9); flex-shrink: 0; font-weight: 600; letter-spacing: 0.3px; }
+.marquee-item::before { content: '▸'; opacity: 0.6; }
+
+/* ========== FOOTER ========== */
+footer { background: var(--navy); color: rgba(255,255,255,0.75); }
+.footer-top {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 50px 24px 30px;
+  display: grid;
+  grid-template-columns: 280px 1fr 1fr 1fr;
+  gap: 40px;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+.footer-brand { display: flex; flex-direction: column; gap: 14px; }
+.footer-logo-row { display: flex; align-items: center; gap: 12px; }
+.footer-emblem {
+  width: 46px; height: 46px;
+  background: var(--red);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  border: 2px solid var(--gold);
+  flex-shrink: 0;
+}
+.footer-logo-name { font-family: 'Noto Serif', serif; font-size: 18px; font-weight: 700; color: white; }
+.footer-logo-tagline { font-size: 10px; color: rgba(255,255,255,0.5); letter-spacing: 1.5px; text-transform: uppercase; }
+.footer-about { font-size: 12.5px; line-height: 1.8; color: rgba(255,255,255,0.55); }
+.footer-col-title { font-size: 13px; font-weight: 700; color: white; margin-bottom: 16px; letter-spacing: 0.5px; text-transform: uppercase; padding-bottom: 8px; border-bottom: 2px solid var(--red); display: inline-block; }
+.footer-links li { margin-bottom: 10px; }
+.footer-links a { font-size: 12.5px; color: rgba(255,255,255,0.6); transition: color 0.2s; display: flex; align-items: center; gap: 6px; }
+.footer-links a::before { content: '›'; color: var(--red); font-size: 16px; line-height: 1; }
+.footer-links a:hover { color: white; }
+.footer-contact-item { display: flex; gap: 10px; margin-bottom: 14px; }
+.footer-contact-icon { font-size: 14px; margin-top: 2px; color: var(--red); flex-shrink: 0; }
+.footer-contact-text { font-size: 12.5px; color: rgba(255,255,255,0.6); line-height: 1.6; }
+.footer-bottom {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 16px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  color: rgba(255,255,255,0.4);
+}
+.footer-bottom-links { display: flex; gap: 20px; }
+.footer-bottom-links a { color: rgba(255,255,255,0.4); transition: color 0.2s; }
+.footer-bottom-links a:hover { color: rgba(255,255,255,0.8); }
+
+/* ========== RESPONSIVE ========== */
+@media (max-width: 1024px) {
+  .products-grid { grid-template-columns: repeat(2,1fr); }
+  .hero-inner { grid-template-columns: 1fr; }
+  .loan-card { max-width: 500px; }
+}
+@media (max-width: 768px) {
+  .nav-inner { display: none; }
+  .top-bar-left { display: none; }
+  .footer-top { grid-template-columns: 1fr; }
+  .notices-grid { grid-template-columns: 1fr; }
+  .why-grid { grid-template-columns: 1fr; }
+  .products-grid { grid-template-columns: 1fr; }
+  .lf-row { grid-template-columns: 1fr; }
+  .hero-stats { gap: 20px; }
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: var(--light-gray); }
+::-webkit-scrollbar-thumb { background: var(--red); border-radius: 10px; }
+</style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="top-bar">
+  <div class="top-bar-inner">
+    <div class="top-bar-left">
+      <a href="#">📍 Locate Branch / ATM</a>
+      <div class="top-bar-divider"></div>
+      <a href="#">☎ Customer Care: 1800-425-2355</a>
+      <div class="top-bar-divider"></div>
+      <a href="#">📧 grievance@bankofmadras.in</a>
+    </div>
+    <div class="top-bar-right">
+      <a href="#">हिंदी</a>
+      <a href="#">தமிழ்</a>
+      <div class="top-bar-divider"></div>
+      <a href="#">Screen Reader</a>
+      <div class="top-bar-divider"></div>
+      <a href="#" class="btn-login">Net Banking Login</a>
+    </div>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header>
+  <div class="header-inner">
+    <div class="logo-wrap">
+      <div class="logo-emblem">
+        <div class="logo-emblem-inner">BOM</div>
+        <div class="logo-emblem-sub">EST 1843</div>
+      </div>
+      <div class="logo-text-wrap">
+        <div class="logo-name">Bank of Madras</div>
+        <div class="logo-tagline">Your Trusted Banking Partner</div>
+        <div class="logo-est">Scheduled Commercial Bank · RBI Regulated</div>
+      </div>
+    </div>
+    <div class="header-right">
+      <div class="hdr-search" title="Search">🔍</div>
+      <button class="hdr-btn hdr-btn-outline">Open Account</button>
+      <button class="hdr-btn hdr-btn-solid">Net Banking</button>
+    </div>
+  </div>
+</header>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <div class="nav-item">
+      <div class="nav-link active">Home</div>
+    </div>
+    <div class="nav-item">
+      <div class="nav-link">Accounts <span class="arrow">▾</span></div>
+      <div class="dropdown">
+        <a href="#">Savings Account</a>
+        <a href="#">Current Account</a>
+        <a href="#">Salary Account</a>
+        <a href="#">Fixed Deposit</a>
+        <a href="#">Recurring Deposit</a>
+      </div>
+    </div>
+    <div class="nav-item">
+      <div class="nav-link">Loans <span class="arrow">▾</span></div>
+      <div class="dropdown">
+        <a href="#">Home Loan</a>
+        <a href="#">Personal Loan</a>
+        <a href="#">Vehicle Loan</a>
+        <a href="#">Education Loan</a>
+        <a href="#">Business Loan</a>
+        <a href="#">Gold Loan</a>
+      </div>
+    </div>
+    <div class="nav-item">
+      <div class="nav-link">Cards <span class="arrow">▾</span></div>
+      <div class="dropdown">
+        <a href="#">Credit Cards</a>
+        <a href="#">Debit Cards</a>
+        <a href="#">Prepaid Cards</a>
+        <a href="#">FASTag</a>
+      </div>
+    </div>
+    <div class="nav-item">
+      <div class="nav-link">Investments <span class="arrow">▾</span></div>
+      <div class="dropdown">
+        <a href="#">Mutual Funds</a>
+        <a href="#">Insurance</a>
+        <a href="#">NPS</a>
+        <a href="#">Sovereign Gold Bond</a>
+      </div>
+    </div>
+    <div class="nav-item">
+      <div class="nav-link">Digital Banking <span class="arrow">▾</span></div>
+      <div class="dropdown">
+        <a href="#">BOM Mobile App</a>
+        <a href="#">Net Banking</a>
+        <a href="#">UPI Services</a>
+        <a href="#">NEFT / RTGS / IMPS</a>
+      </div>
+    </div>
+    <div class="nav-item">
+      <div class="nav-link">NRI Services <span class="arrow">▾</span></div>
+      <div class="dropdown">
+        <a href="#">NRE Account</a>
+        <a href="#">NRO Account</a>
+        <a href="#">FCNR Deposits</a>
+        <a href="#">Remittances</a>
+      </div>
+    </div>
+    <div class="nav-item">
+      <div class="nav-link">About Us <span class="arrow">▾</span></div>
+      <div class="dropdown">
+        <a href="#">History & Heritage</a>
+        <a href="#">Board of Directors</a>
+        <a href="#">Financials</a>
+        <a href="#">CSR Initiatives</a>
+        <a href="#">Careers</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- MARQUEE -->
+<div class="marquee-bar">
+  <div class="marquee-inner">
+    <span class="marquee-item">BOM Home Loan @ 8.40% p.a. – Apply Now</span>
+    <span class="marquee-item">Fixed Deposit Special Scheme: 7.75% for 400 days</span>
+    <span class="marquee-item">BOM Mobile App – Download & Get ₹200 Cashback</span>
+    <span class="marquee-item">Education Loan for Abroad Studies – Up to ₹1.5 Cr</span>
+    <span class="marquee-item">KYC Update Campaign – Visit Your Nearest Branch</span>
+    <span class="marquee-item">PMJDY Account Opening – Free for All Citizens</span>
+    <span class="marquee-item">BOM Home Loan @ 8.40% p.a. – Apply Now</span>
+    <span class="marquee-item">Fixed Deposit Special Scheme: 7.75% for 400 days</span>
+    <span class="marquee-item">BOM Mobile App – Download & Get ₹200 Cashback</span>
+    <span class="marquee-item">Education Loan for Abroad Studies – Up to ₹1.5 Cr</span>
+    <span class="marquee-item">KYC Update Campaign – Visit Your Nearest Branch</span>
+    <span class="marquee-item">PMJDY Account Opening – Free for All Citizens</span>
+  </div>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-inner">
+    <div class="hero-left">
+      <div class="hero-badge">India's Heritage Bank Since 1843</div>
+      <h1>Banking Built on<br><span>Trust, Tradition</span><br>& Technology</h1>
+      <p class="hero-desc">Bank of Madras has served generations of Indians with integrity and excellence. From savings to loans, investments to digital banking — we are your complete financial partner.</p>
+      <div class="hero-btns">
+        <button class="btn-hero-primary" onclick="document.getElementById('loan-section').scrollIntoView({behavior:'smooth'})">Check Loan Eligibility</button>
+        <button class="btn-hero-outline">Explore Services</button>
+      </div>
+      <div class="hero-stats">
+        <div class="h-stat">
+          <div class="h-stat-val">180+</div>
+          <div class="h-stat-label">Years of Service</div>
+        </div>
+        <div class="h-stat">
+          <div class="h-stat-val">2,400+</div>
+          <div class="h-stat-label">Branches Nationwide</div>
+        </div>
+        <div class="h-stat">
+          <div class="h-stat-val">₹3.2L Cr</div>
+          <div class="h-stat-label">Total Business</div>
+        </div>
+        <div class="h-stat">
+          <div class="h-stat-val">1.2 Cr+</div>
+          <div class="h-stat-label">Happy Customers</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- LOAN PREDICTION CARD -->
+    <div class="loan-card" id="loan-section">
+      <div class="loan-card-header">
+        <div class="icon">🏦</div>
+        <div>
+          <div class="loan-card-title">Loan Approval Prediction</div>
+          <div class="loan-card-subtitle">Instant eligibility check powered by AI</div>
+        </div>
+      </div>
+      <div class="loan-form">
+        <div class="lf-row">
+          <div class="lf-group">
+            <label>No. of Dependents</label>
+            <select id="dependents">
+              <option value="">Select</option>
+              <option>0</option><option>1</option><option>2</option><option>3</option><option>4+</option>
+            </select>
+          </div>
+          <div class="lf-group">
+            <label>Education Level</label>
+            <select name="education" id="education">
+              <option value="Graduate">Graduate</option>
+              <option value="Not Graduate">Not Graduate</option>
+            </select>
+          </div>
+        </div>
+        <div class="lf-row">
+          <div class="lf-group">
+            <label>Self Employed</label>
+            <select name="self_employed" id="selfEmployed">
+              <option value="Yes">Yes</option>
+              <option value="No">No</option>
+            </select>
+          </div>
+          <div class="lf-group">
+            <label>Annual Income (₹)</label>
+            <input type="number" name="income_annum" id="income" placeholder="e.g. 800000" step="1000">
+          </div>
+        </div>
+        <div class="lf-row">
+          <div class="lf-group">
+            <label>Loan Amount (₹)</label>
+            <input type="number" name="loan_amount" id="loanAmount" placeholder="e.g. 2500000" step="1000">
+          </div>
+          <div class="lf-group">
+            <label>Loan Term (Months)</label>
+            <input type="number" name="loan_term" id="loanTerm" placeholder="e.g. 120">
+          </div>
+        </div>
+        <div class="lf-row">
+          <div class="lf-group">
+            <label>CIBIL Score</label>
+            <input type="number" name="cibil_score" id="cibil" placeholder="300 – 900">
+          </div>
+          <div class="lf-group">
+            <label>Residential Assets (₹)</label>
+            <input type="number" name="residential_assets_value" id="residential" placeholder="e.g. 5000000" step="1000">
+          </div>
+        </div>
+        <div class="lf-row">
+          <div class="lf-group">
+            <label>Commercial Assets (₹)</label>
+            <input type="number" name="commercial_assets_value" id="commercial" placeholder="e.g. 2000000" step="1000">
+          </div>
+          <div class="lf-group">
+            <label>Luxury Assets (₹)</label>
+            <input type="number" name="luxury_assets_value" id="luxury" placeholder="e.g. 800000" step="1000">
+          </div>
+        </div>
+        <div class="lf-row single">
+          <div class="lf-group">
+            <label>Bank Asset Value (₹)</label>
+            <input type="number" id="bankAsset" placeholder="e.g. 1200000" step="1000">
+          </div>
+        </div>
+        <div class="lf-result" id="lf-result"></div>
+        <button class="btn-predict" onclick="predict()">🔍 Check Loan Eligibility</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- QUICK ACCESS -->
+<div class="quick-access">
+  <div class="qa-inner">
+    <div class="qa-item"><div class="qa-icon">💳</div><div class="qa-label">Credit Card</div></div>
+    <div class="qa-item"><div class="qa-icon">🏠</div><div class="qa-label">Home Loan</div></div>
+    <div class="qa-item"><div class="qa-icon">🚗</div><div class="qa-label">Auto Loan</div></div>
+    <div class="qa-item"><div class="qa-icon">🎓</div><div class="qa-label">Edu Loan</div></div>
+    <div class="qa-item"><div class="qa-icon">📱</div><div class="qa-label">Mobile App</div></div>
+    <div class="qa-item"><div class="qa-icon">💰</div><div class="qa-label">Fixed Deposit</div></div>
+    <div class="qa-item"><div class="qa-icon">🌐</div><div class="qa-label">Net Banking</div></div>
+    <div class="qa-item"><div class="qa-icon">🏧</div><div class="qa-label">ATM Locator</div></div>
+    <div class="qa-item"><div class="qa-icon">📊</div><div class="qa-label">Mutual Fund</div></div>
+    <div class="qa-item"><div class="qa-icon">🔒</div><div class="qa-label">Insurance</div></div>
+  </div>
+</div>
+
+<!-- PRODUCTS -->
+<div class="products-bg">
+  <div class="section">
+    <div class="sec-header-flex">
+      <div>
+        <div class="sec-tag">Our Products</div>
+        <div class="sec-title">Financial Solutions for Every Need</div>
+      </div>
+      <a href="#" class="link-all">View All Products →</a>
+    </div>
+    <div class="products-grid">
+      <div class="product-card">
+        <div class="product-card-top">
+          <div class="product-icon">🏠</div>
+          <div class="product-name">BOM Home Loan</div>
+          <div class="product-desc">Make your dream home a reality with our affordable housing finance solutions and flexible repayment options.</div>
+        </div>
+        <div class="product-card-bottom">
+          <div class="product-rate">
+            <div class="product-rate-val">8.40%</div>
+            <div class="product-rate-label">p.a. onwards</div>
+          </div>
+          <div class="product-apply">Apply Now ›</div>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-card-top">
+          <div class="product-icon">👤</div>
+          <div class="product-name">Personal Loan</div>
+          <div class="product-desc">Instant personal loans for medical emergencies, travel, education, weddings, and all your personal needs.</div>
+        </div>
+        <div class="product-card-bottom">
+          <div class="product-rate">
+            <div class="product-rate-val">10.50%</div>
+            <div class="product-rate-label">p.a. onwards</div>
+          </div>
+          <div class="product-apply">Apply Now ›</div>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-card-top">
+          <div class="product-icon">📈</div>
+          <div class="product-name">Fixed Deposit</div>
+          <div class="product-desc">Grow your savings securely with our high-interest fixed deposit schemes. Special rates for senior citizens.</div>
+        </div>
+        <div class="product-card-bottom">
+          <div class="product-rate">
+            <div class="product-rate-val">7.75%</div>
+            <div class="product-rate-label">p.a. (400 days)</div>
+          </div>
+          <div class="product-apply">Invest Now ›</div>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-card-top">
+          <div class="product-icon">🪙</div>
+          <div class="product-name">Gold Loan</div>
+          <div class="product-desc">Unlock the value of your gold jewellery with instant loans at competitive interest rates. No income proof required.</div>
+        </div>
+        <div class="product-card-bottom">
+          <div class="product-rate">
+            <div class="product-rate-val">9.00%</div>
+            <div class="product-rate-label">p.a. onwards</div>
+          </div>
+          <div class="product-apply">Apply Now ›</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<hr class="divider-line">
+
+<!-- NOTICES -->
+<div class="notices-bg">
+  <div class="section">
+    <div class="notices-grid">
+      <div class="notice-box">
+        <div class="notice-box-header">
+          📢 Latest News & Announcements
+          <a href="#">View All</a>
+        </div>
+        <div class="notice-item">
+          <div class="notice-dot"></div>
+          <div>
+            <div class="notice-text">BOM launches new Digital Savings Account with zero balance facility for all Indians</div>
+            <div class="notice-date">18 March 2026</div>
+          </div>
+        </div>
+        <div class="notice-item">
+          <div class="notice-dot"></div>
+          <div>
+            <div class="notice-text">Special Fixed Deposit scheme at 7.75% p.a. for 400 days — limited period offer</div>
+            <div class="notice-date">15 March 2026</div>
+          </div>
+        </div>
+        <div class="notice-item">
+          <div class="notice-dot"></div>
+          <div>
+            <div class="notice-text">BOM opens 50 new branches across Tamil Nadu and Andhra Pradesh in Q4 FY26</div>
+            <div class="notice-date">10 March 2026</div>
+          </div>
+        </div>
+        <div class="notice-item">
+          <div class="notice-dot"></div>
+          <div>
+            <div class="notice-text">Q3 FY2025-26 Net Profit rises 18% YoY to ₹3,240 crore — Strong asset quality maintained</div>
+            <div class="notice-date">4 March 2026</div>
+          </div>
+        </div>
+      </div>
+      <div class="notice-box">
+        <div class="notice-box-header">
+          📋 Tenders & Notices
+          <a href="#">View All</a>
+        </div>
+        <div class="notice-item">
+          <div class="notice-dot"></div>
+          <div>
+            <div class="notice-text">Tender for Annual Maintenance Contract of CCTV surveillance systems at Chennai HO</div>
+            <div class="notice-date">Deadline: 28 March 2026</div>
+          </div>
+        </div>
+        <div class="notice-item">
+          <div class="notice-dot"></div>
+          <div>
+            <div class="notice-text">Request for Proposal: Core Banking System Upgrade — Technology Division</div>
+            <div class="notice-date">Deadline: 5 April 2026</div>
+          </div>
+        </div>
+        <div class="notice-item">
+          <div class="notice-dot"></div>
+          <div>
+            <div class="notice-text">Empanelment of advocates for recovery of NPA accounts in Tamil Nadu region</div>
+            <div class="notice-date">Deadline: 1 April 2026</div>
+          </div>
+        </div>
+        <div class="notice-item">
+          <div class="notice-dot"></div>
+          <div>
+            <div class="notice-text">Notice: Annual General Meeting of shareholders scheduled for 15 April 2026 at Chennai</div>
+            <div class="notice-date">18 March 2026</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- WHY CHOOSE BOM -->
+<div class="products-bg">
+  <div class="section">
+    <div class="sec-header" style="text-align:center">
+      <div class="sec-tag">Why Bank with Us</div>
+      <div class="sec-title">The BOM Advantage</div>
+      <p class="sec-sub" style="max-width:600px;margin:0 auto">Over 180 years of banking excellence, trust, and innovation. Here's why millions of Indians choose Bank of Madras.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="why-icon">🏛️</div>
+        <div class="why-title">Legacy & Trust</div>
+        <div class="why-desc">Established in 1843, Bank of Madras is one of India's oldest financial institutions with an unmatched heritage of integrity and stability.</div>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">🔒</div>
+        <div class="why-title">RBI Regulated & Insured</div>
+        <div class="why-desc">Fully regulated by the Reserve Bank of India. All deposits insured under DICGC up to ₹5 lakh, ensuring complete peace of mind.</div>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">📱</div>
+        <div class="why-title">Digital-First Banking</div>
+        <div class="why-desc">Our award-winning BOM Mobile App and Net Banking platform offer seamless, 24×7 access to all banking services from anywhere.</div>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">🌍</div>
+        <div class="why-title">Pan-India Network</div>
+        <div class="why-desc">2,400+ branches and 4,800+ ATMs across all 28 states and 8 UTs, ensuring you're never far from your bank.</div>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">🤝</div>
+        <div class="why-title">Customer-First Approach</div>
+        <div class="why-desc">Dedicated relationship managers, 24×7 customer support in 12 languages, and doorstep banking services for senior citizens.</div>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">🌱</div>
+        <div class="why-title">Green Banking</div>
+        <div class="why-desc">Committed to ESG principles with special rates for solar energy loans, EV financing, and paperless digital banking.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <div class="footer-logo-row">
+        <div class="footer-emblem">
+          <div style="font-family:'Noto Serif',serif;font-size:14px;font-weight:700;color:white;letter-spacing:-0.5px;">BOM</div>
+        </div>
+        <div>
+          <div class="footer-logo-name">Bank of Madras</div>
+          <div class="footer-logo-tagline">Est. 1843 · RBI Regulated</div>
+        </div>
+      </div>
+      <p class="footer-about">Serving generations of Indians with integrity, trust, and financial excellence for over 180 years. Your aspirations are our commitment.</p>
+      <div style="display:flex;gap:10px;margin-top:8px;">
+        <a href="#" style="width:32px;height:32px;background:rgba(255,255,255,0.1);border-radius:50%;display:flex;align-items:center;justify-content:center;color:white;font-size:14px;transition:background 0.2s;" onmouseover="this.style.background='#c0282d'" onmouseout="this.style.background='rgba(255,255,255,0.1)'">f</a>
+        <a href="#" style="width:32px;height:32px;background:rgba(255,255,255,0.1);border-radius:50%;display:flex;align-items:center;justify-content:center;color:white;font-size:12px;transition:background 0.2s;" onmouseover="this.style.background='#c0282d'" onmouseout="this.style.background='rgba(255,255,255,0.1)'">in</a>
+        <a href="#" style="width:32px;height:32px;background:rgba(255,255,255,0.1);border-radius:50%;display:flex;align-items:center;justify-content:center;color:white;font-size:14px;transition:background 0.2s;" onmouseover="this.style.background='#c0282d'" onmouseout="this.style.background='rgba(255,255,255,0.1)'">▶</a>
+      </div>
+    </div>
+    <div>
+      <div class="footer-col-title">Personal Banking</div>
+      <ul class="footer-links">
+        <li><a href="#">Savings Account</a></li>
+        <li><a href="#">Home Loan</a></li>
+        <li><a href="#">Personal Loan</a></li>
+        <li><a href="#">Credit Cards</a></li>
+        <li><a href="#">Fixed Deposits</a></li>
+        <li><a href="#">Insurance</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Digital Services</div>
+      <ul class="footer-links">
+        <li><a href="#">BOM Mobile App</a></li>
+        <li><a href="#">Net Banking</a></li>
+        <li><a href="#">UPI / BHIM BOM</a></li>
+        <li><a href="#">NEFT / RTGS / IMPS</a></li>
+        <li><a href="#">FASTag</a></li>
+        <li><a href="#">Video KYC</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Contact Us</div>
+      <div class="footer-contact-item">
+        <div class="footer-contact-icon">📞</div>
+        <div class="footer-contact-text">Toll Free: 1800-425-2355<br>Available 24×7 | All Days</div>
+      </div>
+      <div class="footer-contact-item">
+        <div class="footer-contact-icon">📧</div>
+        <div class="footer-contact-text">customercare@bankofmadras.in<br>grievance@bankofmadras.in</div>
+      </div>
+      <div class="footer-contact-item">
+        <div class="footer-contact-icon">🏛️</div>
+        <div class="footer-contact-text">Head Office: No. 1, Anna Salai,<br>Chennai - 600 002, Tamil Nadu</div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div>© 2024 Bank of Madras. All Rights Reserved. | GSTIN: 33AABCB1234M1Z5</div>
+    <div class="footer-bottom-links">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Use</a>
+      <a href="#">Disclaimer</a>
+      <a href="#">Sitemap</a>
+      <a href="#">RTI</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+function predict() {
+  const cibil = parseInt(document.getElementById('cibil').value) || 0;
+  const income = parseFloat(document.getElementById('income').value) || 0;
+  const loanAmount = parseFloat(document.getElementById('loanAmount').value) || 0;
+  const residential = parseFloat(document.getElementById('residential').value) || 0;
+  const commercial = parseFloat(document.getElementById('commercial').value) || 0;
+  const luxury = parseFloat(document.getElementById('luxury').value) || 0;
+  const bankAsset = parseFloat(document.getElementById('bankAsset').value) || 0;
+  const loanTerm = parseInt(document.getElementById('loanTerm').value) || 1;
+  const education = document.getElementById('education').value;
+
+  const result = document.getElementById('lf-result');
+
+  if (!cibil || !income || !loanAmount) {
+    result.className = 'lf-result rejected';
+    result.innerHTML = '⚠ Please enter at least CIBIL Score, Annual Income, and Loan Amount.';
+    return;
+  }
+
+  const totalAssets = residential + commercial + luxury + bankAsset;
+  const dti = loanAmount / income;
+  const emi = loanAmount / loanTerm;
+  const monthlyIncome = income / 12;
+
+  let score = 0;
+  if (cibil >= 750) score += 40;
+  else if (cibil >= 650) score += 25;
+  else if (cibil >= 550) score += 10;
+  else score -= 10;
+
+  if (dti < 3) score += 25;
+  else if (dti < 5) score += 15;
+  else if (dti < 8) score += 5;
+
+  if (totalAssets > loanAmount * 1.2) score += 20;
+  else if (totalAssets > loanAmount * 0.8) score += 12;
+  else if (totalAssets > loanAmount * 0.5) score += 6;
+
+  if (emi / monthlyIncome < 0.35) score += 10;
+  else if (emi / monthlyIncome < 0.5) score += 5;
+
+  if (education === 'Graduate') score += 5;
+
+  if (score >= 55) {
+    const confidence = Math.min(score + 8, 97);
+    result.className = 'lf-result approved';
+    result.innerHTML = `✅ Congratulations! Your loan is likely to be <strong>APPROVED</strong>.<br><small>AI Confidence: ${confidence}% | Refer to your nearest BOM branch for final sanction.</small>`;
+  } else {
+    const confidence = Math.min(110 - score, 96);
+    result.className = 'lf-result rejected';
+    result.innerHTML = `❌ Based on the details, your loan may be <strong>REJECTED</strong>.<br><small>AI Confidence: ${confidence}% | Visit your BOM branch to explore other options.</small>`;
+  }
+}
+</script>
+</body>
+</html>
